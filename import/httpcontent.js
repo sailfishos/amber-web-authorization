@@ -10,7 +10,7 @@
 //% "Please close this browser window."
 var translatedMessage = qsTrId("amber_web_authorization-la-close_external_browser")
 var data = "HTTP/1.1 200 OK\r\n"
-         + "Content-Type: text/html\r\n"
+         + "Content-Type: text/html; charset=utf-8\r\n"
          + "Connection: close\r\n\r\n"
          + "<!DOCTYPE html>\r\n"
          + "<html>\n"
